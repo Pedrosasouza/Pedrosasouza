@@ -71,28 +71,28 @@ Agente autônomo com **LangGraph** e **ReAct** que entende pedidos em linguagem 
 </td>
 <td width="50%">
 
-#### 🖥️ [StreamGrid](https://github.com/Pedrosasouza/screenshare-p2p)
-Compartilhamento de múltiplas telas em tempo real via **WebRTC P2P Mesh** com módulo nativo em **Rust (WASAPI Loopback)** para isolamento de áudio por processo (PID) no Windows.
+#### [CSV Chart Generator](https://github.com/Pedrosasouza/csv-converter)
+Ferramenta web em **React**, **TypeScript** e **FastAPI** para importação de CSV, inferência de tipos de colunas, preview interativo com **Recharts** e exportação em PNG.
 
-`WebRTC` `Rust` `Node.js` `Socket.io` `Neutralinojs`
+`React` `TypeScript` `Tailwind CSS` `FastAPI` `Vitest`
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-#### 🏞️ [SlopeMonitor-IoT](https://github.com/Pedrosasouza/SlopeMonitor-IoT)
-Sistema IoT completo para **monitoramento de encostas e prevenção de deslizamentos**, desenvolvido no **HackaTruck (Apple/IBM)**. Sensores Arduino + app iOS com mapa em tempo real.
+#### 🖥️ [StreamGrid](https://github.com/Pedrosasouza/screenshare-p2p)
+Compartilhamento de múltiplas telas em tempo real via **WebRTC P2P Mesh** com módulo nativo em **Rust (WASAPI Loopback)** para isolamento de áudio por processo (PID) no Windows.
 
-`SwiftUI` `MapKit` `C++ Arduino` `Node-RED` `IoT`
+`WebRTC` `Rust` `Node.js` `Socket.io` `Neutralinojs`
 
 </td>
 <td width="50%">
 
-#### 📅 [JavaEventPlanner](https://github.com/Pedrosasouza/JavaEventPlanner)
-App desktop em **Java Swing** no padrão **MVC** para gerenciamento de eventos, com regras de repetição, categorias e persistência local. Aplicação de **POO** com herança e polimorfismo.
+#### 🏞️ [SlopeMonitor-IoT](https://github.com/Pedrosasouza/SlopeMonitor-IoT)
+Sistema IoT completo para **monitoramento de encostas e prevenção de deslizamentos**, desenvolvido no **HackaTruck (Apple/IBM)**. Sensores Arduino + app iOS com mapa em tempo real.
 
-`Java 17+` `Swing GUI` `MVC` `POO` `File I/O`
+`SwiftUI` `MapKit` `C++ Arduino` `Node-RED` `IoT`
 
 </td>
 </tr>
