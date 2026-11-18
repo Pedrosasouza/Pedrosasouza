@@ -84,7 +84,7 @@ Ferramenta web em **React**, **TypeScript** e **FastAPI** para importação de C
 #### 🖥️ [StreamGrid](https://github.com/Pedrosasouza/screenshare-p2p)
 Compartilhamento de múltiplas telas em tempo real via **WebRTC P2P Mesh** com módulo nativo em **Rust (WASAPI Loopback)** para isolamento de áudio por processo (PID) no Windows.
 
-`WebRTC` `Rust` `Node.js` `Socket.io` `Neutralinojs`
+`WebRTC` `Rust` `Node.js` `Socket.io` 
 
 </td>
 <td width="50%">
