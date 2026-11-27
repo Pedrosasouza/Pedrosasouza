@@ -16,13 +16,13 @@
 
 ### 🧑‍💻 Sobre mim
 
-Sou desenvolvedor de software com foco em **Backend, Full Stack e Inteligência Artificial**, cursando Sistemas de Informação na **USP São Carlos (ICMC)**.
+Sou desenvolvedor de software com foco em Inteligência Artificial e Desenvolvimento Web, cursando Sistemas de Informação na USP São Carlos (ICMC).
 
-Gosto de colocar a mão na massa e entender como as coisas funcionam por baixo dos panos — tirando ideias do papel até virarem ferramentas que resolvem problemas reais. Já atuei no desenvolvimento colaborativo de aplicações web no **USPCodeLab São Carlos**, construí soluções integrando mobile e hardware no programa **HackaTruck MakerSpace (Eldorado, IBM e Apple)** e, nos meus projetos autorais, venho explorando desde agentes autônomos com **LangGraph e Python** até sistemas em tempo real com **WebRTC e Rust**.
+Gosto de colocar a mão na massa e entender como as coisas funcionam por baixo dos panos, transformando ideias em ferramentas que resolvem problemas reais. Participei do desenvolvimento de aplicações web no USPCodeLab São Carlos e construí soluções integrando mobile e hardware no programa HackaTruck MakerSpace (Eldorado, IBM e Apple). Nos meus projetos pessoais, tenho explorado desde agentes autônomos com LangGraph e Python até sistemas de comunicação em tempo real com WebRTC e Rust.
 
-Mais do que colecionar ferramentas, me interesso por arquitetura bem pensada, código testável e produtos que façam sentido para quem está usando na ponta. Busco uma oportunidade em **Desenvolvimento de Software** (com interesse especial em Engenharia de Software, IA e Dados) para construir soluções de impacto em equipe.
+Tenho interesse especial em arquitetura de software, código testável e no desenvolvimento de produtos que realmente façam sentido para quem vai utilizá-los. Atualmente, busco uma oportunidade em Desenvolvimento de Software, com interesse em Engenharia de Software, IA e Dados, onde possa aprender, contribuir e evoluir junto com uma equipe.
 
-Fora do computador, gosto muito de **resolver puzzles, jogar, ler e ouvir música** — inclusive boa parte dos repositórios daqui nasce justamente dessa mania de encarar um problema do dia a dia como um quebra-cabeça até encontrar um jeito elegante de resolvê-lo.
+Fora do computador, gosto de resolver puzzles, jogar, ler e ouvir música. Curiosamente, muitos dos meus projetos nascem justamente dessa vontade de encarar problemas do cotidiano como quebra-cabeças e encontrar maneiras de resolvê-los.
 
 ---
 
