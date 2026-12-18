@@ -59,7 +59,7 @@ Compartilhamento de múltiplas telas em tempo real via **WebRTC P2P Mesh** com m
 <td width="50%">
 
 #### 🏞️ [SlopeMonitor-IoT](https://github.com/Pedrosasouza/SlopeMonitor-IoT)
-Sistema IoT completo para **monitoramento de encostas e prevenção de deslizamentos**, desenvolvido no **HackaTruck MakerSpace (Eldorado/IBM/Apple)** — *melhor avaliação entre as equipes da turma*. Sensores Arduino + app iOS com mapa em tempo real.
+Sistema IoT completo para **monitoramento de encostas e prevenção de deslizamentos**, desenvolvido no **HackaTruck MakerSpace (Eldorado/IBM/Apple)** - Sensores Arduino + app iOS com mapa em tempo real.
 
 `SwiftUI` `MapKit` `C++ Arduino` `Node-RED` `IoT`
 
